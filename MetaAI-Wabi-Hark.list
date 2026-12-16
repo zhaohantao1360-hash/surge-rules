@@ -1,6 +1,6 @@
-# NAME: Meta AI / Muse + Wabi + Hark
+# NAME: Meta AI / Muse + Wabi + Hark + Pickle
 # Surge Rule Set
-# Updated: 2026-10-21
+# Updated: 2026-12-16
 
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaivm.com
@@ -24,3 +24,9 @@ DOMAIN-SUFFIX,hark.com
 DOMAIN,hark-media-prod.s3.us-west-2.amazonaws.com
 DOMAIN,hark-media-prod.s3.amazonaws.com
 DOMAIN-SUFFIX,today.ai
+
+# Pickle (added 2026-12-16)
+# Official website: https://pickle.com/ ; pickle.ai redirects there
+# app.pickle.com serves the web app, cdn.pickle.com the static CDN
+DOMAIN-SUFFIX,pickle.com
+DOMAIN-SUFFIX,pickle.ai
